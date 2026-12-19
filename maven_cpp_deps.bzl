@@ -634,6 +634,10 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
         build_file = "@bzlmodrio-phoenix6//private/cpp/api-cpp-sim:shared.BUILD.bazel",
     )
 
+    return mctx.extension_metadata(
+        reproducible = True,
+    )
+
 deps = module_extension(
     __setup_bzlmodrio_phoenix6_cpp_dependencies,
 )
