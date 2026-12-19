@@ -38,6 +38,7 @@ cc_library(
     visibility = ["//visibility:public"],
     deps = select({
         "@wpilib_toolchains//constraints/is_systemcore:systemcore": [
+            "//private/cpp/api-cpp:shared",
             "//private/cpp/tools:shared",
         ],
         "//conditions:default": [

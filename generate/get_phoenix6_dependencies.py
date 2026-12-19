@@ -9,8 +9,8 @@ def get_phoenix6_dependencies(
     use_local_allwpilib=False,
     use_local_opencv=False,
     use_local_ni=True,
-    allwpilib_version_override="2027.0.0-alpha-8",
-    opencv_version_override="2027.4.13.0-3.bcr1",
+    allwpilib_version_override="2027.0.0-alpha-8.bcr1",
+    opencv_version_override="2027.4.13.0-4",
 ):
     sim_install_name_classes = [
         # "simCANCoder",
@@ -107,6 +107,7 @@ def get_phoenix6_dependencies(
         },
         jni_deps={
             "@wpilib_toolchains//constraints/is_systemcore:systemcore": [
+                "api-cpp",
                 "tools",
             ],
             "//conditions:default": [
