@@ -1,23 +1,23 @@
 module(
     name = "bzlmodrio-phoenix6",
-    version = "26.3.0",
+    version = "26.70.0-alpha-2",
 )
 
 bazel_dep(name = "buildifier_prebuilt", version = "8.5.1.2")
 bazel_dep(name = "platforms", version = "0.0.11")
 bazel_dep(name = "rules_cc", version = "0.2.13")
 bazel_dep(name = "rules_java", version = "8.16.1")
-bazel_dep(name = "rules_bzlmodrio_toolchains", version = "2025-1.bcr5")
-bazel_dep(name = "rules_bzlmodrio_jdk", version = "17.0.12-7.bcr1")
-bazel_dep(name = "bzlmodrio-allwpilib", version = "2026.1.1")
-bazel_dep(name = "bzlmodrio-opencv", version = "2025.4.10.0-3.bcr3")
-bazel_dep(name = "bzlmodrio-ni", version = "2026.1.0")
+bazel_dep(name = "wpilib_toolchains", version = "2027-1.bcr1")
+
+# bazel_dep(name = "rules_bzlmodrio_jdk", version = "17.0.12-7.bcr1")
+bazel_dep(name = "bzlmodrio-allwpilib", version = "2027.0.0-alpha-8.bcr1")
+bazel_dep(name = "bzlmodrio-opencv", version = "2027.4.13.0-4")
 
 deps = use_extension("//:maven_cpp_deps.bzl", "deps")
 use_repo(
     deps,
     "bazelrio_com_ctre_phoenix6_api-cpp_linuxarm64",
-    "bazelrio_com_ctre_phoenix6_api-cpp_linuxathena",
+    "bazelrio_com_ctre_phoenix6_api-cpp_linuxsystemcore",
     "bazelrio_com_ctre_phoenix6_api-cpp_linuxx86-64",
     "bazelrio_com_ctre_phoenix6_api-cpp_windowsx86-64",
     "bazelrio_com_ctre_phoenix6_sim_api-cpp-sim_linuxarm64",
@@ -86,12 +86,12 @@ use_repo(
     "bazelrio_com_ctre_phoenix6_sim_wpiapi-cpp-sim_windowsx86-64",
     "bazelrio_com_ctre_phoenix6_tools_headers",
     "bazelrio_com_ctre_phoenix6_tools_linuxarm64",
-    "bazelrio_com_ctre_phoenix6_tools_linuxathena",
+    "bazelrio_com_ctre_phoenix6_tools_linuxsystemcore",
     "bazelrio_com_ctre_phoenix6_tools_linuxx86-64",
     "bazelrio_com_ctre_phoenix6_tools_windowsx86-64",
     "bazelrio_com_ctre_phoenix6_wpiapi-cpp_headers",
     "bazelrio_com_ctre_phoenix6_wpiapi-cpp_linuxarm64",
-    "bazelrio_com_ctre_phoenix6_wpiapi-cpp_linuxathena",
+    "bazelrio_com_ctre_phoenix6_wpiapi-cpp_linuxsystemcore",
     "bazelrio_com_ctre_phoenix6_wpiapi-cpp_linuxx86-64",
     "bazelrio_com_ctre_phoenix6_wpiapi-cpp_windowsx86-64",
 )

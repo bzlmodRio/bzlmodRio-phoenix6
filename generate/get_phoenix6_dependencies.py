@@ -9,11 +9,11 @@ def get_phoenix6_dependencies(
     use_local_allwpilib=False,
     use_local_opencv=False,
     use_local_ni=True,
-    allwpilib_version_override="2026.1.1",
-    opencv_version_override="2025.4.10.0-3.bcr3",
-    ni_version_override="2026.1.0",
+    allwpilib_version_override="2027.0.0-alpha-8.bcr1",
+    opencv_version_override="2027.4.13.0-4",
 ):
     sim_install_name_classes = [
+        # "simCANCoder",
         "simPigeonIMU",
         "simProPigeon2",
         "simProCANcoder",
@@ -31,7 +31,6 @@ def get_phoenix6_dependencies(
             use_local_opencv=use_local_opencv,
             use_local_ni=use_local_ni,
             opencv_version_override=opencv_version_override,
-            ni_version_override=ni_version_override,
         ),
         use_local_version=use_local_allwpilib,
         local_rel_folder="../../libraries/bzlmodRio-allwpilib",
@@ -45,6 +44,7 @@ def get_phoenix6_dependencies(
         fail_on_hash_miss=False,
         has_static_libraries=False,
         install_name_lookup={
+            # "simCANCoder": dict(deps=[], artifact_install_name="CTRE_SimCANCoder"),
             "simPigeonIMU": dict(deps=[], artifact_install_name="CTRE_SimPigeonIMU"),
             "simProPigeon2": dict(deps=[], artifact_install_name="CTRE_SimProPigeon2"),
             "simProCANcoder": dict(
@@ -72,6 +72,8 @@ def get_phoenix6_dependencies(
             "wpiapi-cpp-sim": dict(
                 deps=[
                     "tools-sim",
+                    allwpilib_dependency.container.get_cc_dependency("drivers-cpp"),
+                    allwpilib_dependency.container.get_cc_dependency("fields-cpp"),
                     allwpilib_dependency.container.get_cc_dependency("wpilibc-cpp"),
                 ],
                 artifact_install_name="CTRE_Phoenix6_WPISim",
@@ -84,11 +86,12 @@ def get_phoenix6_dependencies(
         "phoenix6-hal",
         deps=[],
         platform_deps={
-            "@rules_bzlmodrio_toolchains//constraints/is_roborio:roborio": [
+            "@wpilib_toolchains//constraints/is_systemcore:systemcore": [
+                "mrclib-cpp",
                 "tools",
-                "ni",
             ],
             "//conditions:default": [
+                # "simCANCoder",
                 "simPigeonIMU",
                 "simProCANcoder",
                 "simProCANdi",
@@ -103,11 +106,13 @@ def get_phoenix6_dependencies(
             ],
         },
         jni_deps={
-            "@rules_bzlmodrio_toolchains//constraints/is_roborio:roborio": [
+            "@wpilib_toolchains//constraints/is_systemcore:systemcore": [
+                "api-cpp",
                 "tools",
             ],
             "//conditions:default": [
                 "api-cpp-sim",
+                # "simCANCoder",
                 "simPigeonIMU",
                 "simProCANcoder",
                 "simProCANdi",
@@ -128,9 +133,12 @@ def get_phoenix6_dependencies(
         deps=[
             "phoenix6-hal",
             "wpilibc-cpp",
+            "drivers-cpp",
+            "fields-cpp",
+            "mrclib-cpp",
         ],
         platform_deps={
-            "@rules_bzlmodrio_toolchains//constraints/is_roborio:roborio": [
+            "@wpilib_toolchains//constraints/is_systemcore:systemcore": [
                 "wpiapi-cpp",
             ],
             "//conditions:default": [
