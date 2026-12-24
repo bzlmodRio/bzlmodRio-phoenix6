@@ -9,7 +9,7 @@ import com.ctre.phoenix6.sim.TalonFXSimState;
 import org.wpilib.command2.SubsystemBase;
 import org.wpilib.framework.RobotBase;
 import org.wpilib.math.system.DCMotor;
-import org.wpilib.math.util.Units;
+import org.wpilib.math.util.UnitConversions;
 import org.wpilib.simulation.ElevatorSim;
 import org.wpilib.system.RobotController;
 import org.wpilib.telemetry.Telemetry;
@@ -21,12 +21,12 @@ public class Elevator extends SubsystemBase {
   private static final double kD = 0.0;
 
   private static final double kElevatorGearing = 10.0;
-  private static final double kElevatorDrumRadius = Units.inchesToMeters(2);
+  private static final double kElevatorDrumRadius = UnitConversions.inchesToMeters(2);
   private static final double kCarriageMass = 4.0;
 
   private static final DCMotor kElevatorGearbox = DCMotor.getVex775Pro(4);
-  private static final double kMinElevatorHeight = Units.inchesToMeters(0);
-  private static final double kMaxElevatorHeight = Units.inchesToMeters(50);
+  private static final double kMinElevatorHeight = UnitConversions.inchesToMeters(0);
+  private static final double kMaxElevatorHeight = UnitConversions.inchesToMeters(50);
 
   private final TalonFX m_motor;
 
@@ -91,7 +91,7 @@ public class Elevator extends SubsystemBase {
   @Override
   public void simulationPeriodic() {
     m_elevatorSim.setInput(
-        m_motor.getDutyCycle().getValueAsDouble() * RobotController.getInputVoltage());
+        m_motor.getDutyCycle().getValueAsDouble() * RobotController.getBatteryVoltage());
     m_elevatorSim.update(0.02);
     m_motorSim.setRawRotorPosition(m_elevatorSim.getPosition());
   }

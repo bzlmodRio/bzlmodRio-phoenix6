@@ -9,6 +9,7 @@ alias(
 cc_library(
     name = "shared_interface",
     srcs = select({
+        "@wpilib_toolchains//conditions:windows_arm64": ["@bazelrio_com_ctre_phoenix6_sim_simprocandle_windowsarm64//:shared_interface"],
         "@wpilib_toolchains//conditions:windows_x86_64": ["@bazelrio_com_ctre_phoenix6_sim_simprocandle_windowsx86-64//:shared_interface"],
     }),
     linkstatic = True,
@@ -26,6 +27,7 @@ filegroup(
     srcs = select({
         "@wpilib_toolchains//conditions:linux_x86_64": ["@bazelrio_com_ctre_phoenix6_sim_simprocandle_linuxx86-64//:shared"],
         "@wpilib_toolchains//conditions:osx": ["@bazelrio_com_ctre_phoenix6_sim_simprocandle_osxuniversal//:shared"],
+        "@wpilib_toolchains//conditions:windows_arm64": ["@bazelrio_com_ctre_phoenix6_sim_simprocandle_windowsarm64//:shared"],
         "@wpilib_toolchains//conditions:windows_x86_64": ["@bazelrio_com_ctre_phoenix6_sim_simprocandle_windowsx86-64//:shared"],
         "@wpilib_toolchains//constraints/is_trixie64:trixie64": ["@bazelrio_com_ctre_phoenix6_sim_simprocandle_linuxarm64//:shared"],
         "//conditions:default": [],
