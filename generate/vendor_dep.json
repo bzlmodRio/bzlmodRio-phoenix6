@@ -1,13 +1,13 @@
 {
-    "fileName": "Phoenix6-26.70.0-alpha-2.json",
+    "fileName": "Phoenix6-frc2027.1-1-latest.json",
     "name": "CTRE-Phoenix (v6)",
-    "version": "26.70.0-alpha-2",
-    "wpilibYear": "2027_alpha7",
+    "version": "27.0.0-beta-1",
+    "wpilibVersion": "2027.1-1",
     "uuid": "e995de00-2c64-4df5-8831-c1441420ff19",
     "mavenUrls": [
         "https://maven.ctr-electronics.com/release/"
     ],
-    "jsonUrl": "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/latest/Phoenix6-frc2027-latest.json",
+    "jsonUrl": "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/latest/Phoenix6-frc2027.1-1-latest.json",
     "conflictsWith": [
         {
             "uuid": "e7900d8d-826f-4dca-a1ff-182f658e98af",

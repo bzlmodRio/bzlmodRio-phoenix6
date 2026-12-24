@@ -334,6 +334,9 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
         url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon3/27.0.0-beta-1/simProPigeon3-27.0.0-beta-1-osxuniversal.zip",
         sha256 = "af79040ac0e779135734e15c096117d1b9b41e6fc0645905e3dd3ad9c922879d",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProPigeon3:shared.BUILD.bazel",
+        patch_cmds = [
+            "install_name_tool -id @rpath/libCTRE_SimProPigeon3.dylib osx/universal/shared/libCTRE_SimProPigeon3.dylib",
+        ],
     )
     maybe(
         http_archive,
@@ -605,6 +608,7 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
             "install_name_tool -change libCTRE_SimProCANdi.dylib @rpath/libCTRE_SimProCANdi.dylib osx/universal/shared/libCTRE_PhoenixTools_Sim.dylib",
             "install_name_tool -change libCTRE_SimProCANdle.dylib @rpath/libCTRE_SimProCANdle.dylib osx/universal/shared/libCTRE_PhoenixTools_Sim.dylib",
             "install_name_tool -change libCTRE_SimProPigeon2.dylib @rpath/libCTRE_SimProPigeon2.dylib osx/universal/shared/libCTRE_PhoenixTools_Sim.dylib",
+            "install_name_tool -change libCTRE_SimProPigeon3.dylib @rpath/libCTRE_SimProPigeon3.dylib osx/universal/shared/libCTRE_PhoenixTools_Sim.dylib",
             "install_name_tool -change libCTRE_SimProTalonFX.dylib @rpath/libCTRE_SimProTalonFX.dylib osx/universal/shared/libCTRE_PhoenixTools_Sim.dylib",
             "install_name_tool -change libCTRE_SimTalonSRX.dylib @rpath/libCTRE_SimTalonSRX.dylib osx/universal/shared/libCTRE_PhoenixTools_Sim.dylib",
             "install_name_tool -change libCTRE_SimVictorSPX.dylib @rpath/libCTRE_SimVictorSPX.dylib osx/universal/shared/libCTRE_PhoenixTools_Sim.dylib",
@@ -701,6 +705,7 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
             "install_name_tool -change libCTRE_SimProCANdi.dylib @rpath/libCTRE_SimProCANdi.dylib osx/universal/shared/libCTRE_Phoenix6_WPISim.dylib",
             "install_name_tool -change libCTRE_SimProCANdle.dylib @rpath/libCTRE_SimProCANdle.dylib osx/universal/shared/libCTRE_Phoenix6_WPISim.dylib",
             "install_name_tool -change libCTRE_SimProPigeon2.dylib @rpath/libCTRE_SimProPigeon2.dylib osx/universal/shared/libCTRE_Phoenix6_WPISim.dylib",
+            "install_name_tool -change libCTRE_SimProPigeon3.dylib @rpath/libCTRE_SimProPigeon3.dylib osx/universal/shared/libCTRE_Phoenix6_WPISim.dylib",
             "install_name_tool -change libCTRE_SimProTalonFX.dylib @rpath/libCTRE_SimProTalonFX.dylib osx/universal/shared/libCTRE_Phoenix6_WPISim.dylib",
             "install_name_tool -change libCTRE_SimTalonSRX.dylib @rpath/libCTRE_SimTalonSRX.dylib osx/universal/shared/libCTRE_Phoenix6_WPISim.dylib",
             "install_name_tool -change libCTRE_SimVictorSPX.dylib @rpath/libCTRE_SimVictorSPX.dylib osx/universal/shared/libCTRE_Phoenix6_WPISim.dylib",

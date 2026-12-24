@@ -9,13 +9,14 @@ def get_phoenix6_dependencies(
     use_local_allwpilib=False,
     use_local_opencv=False,
     use_local_ni=True,
-    allwpilib_version_override="2027.0.0-alpha-8.bcr1",
+    allwpilib_version_override="2027.1-1.0-beta",
     opencv_version_override="2027.4.13.0-4",
 ):
     sim_install_name_classes = [
         # "simCANCoder",
         "simPigeonIMU",
         "simProPigeon2",
+        "simProPigeon3",
         "simProCANcoder",
         "simProCANdi",
         "simProCANdle",
@@ -47,6 +48,7 @@ def get_phoenix6_dependencies(
             # "simCANCoder": dict(deps=[], artifact_install_name="CTRE_SimCANCoder"),
             "simPigeonIMU": dict(deps=[], artifact_install_name="CTRE_SimPigeonIMU"),
             "simProPigeon2": dict(deps=[], artifact_install_name="CTRE_SimProPigeon2"),
+            "simProPigeon3": dict(deps=[], artifact_install_name="CTRE_SimProPigeon3"),
             "simProCANcoder": dict(
                 deps=[], artifact_install_name="CTRE_SimProCANcoder"
             ),
@@ -98,6 +100,7 @@ def get_phoenix6_dependencies(
                 "simProCANdle",
                 "simProCANrange",
                 "simProPigeon2",
+                "simProPigeon3",
                 "simProTalonFX",
                 "simProTalonFXS",
                 "simTalonSRX",
@@ -119,6 +122,7 @@ def get_phoenix6_dependencies(
                 "simProCANdle",
                 "simProCANrange",
                 "simProPigeon2",
+                "simProPigeon3",
                 "simProTalonFX",
                 "simProTalonFXS",
                 "simTalonSRX",
