@@ -26,36 +26,43 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simpigeonimu_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simPigeonIMU/26.70.0-alpha-2/simPigeonIMU-26.70.0-alpha-2-headers.zip",
-        sha256 = "5e1a41004316e8baa098ce040e746a51c1aa67df20aa3a46ac6c1131acad7bc6",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simPigeonIMU/27.0.0-beta-1/simPigeonIMU-27.0.0-beta-1-headers.zip",
+        sha256 = "a8ba0083d9444f1c16501f5eff1449a0510224119f88c7c6a9ef26b40583854a",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simpigeonimu_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simPigeonIMU/26.70.0-alpha-2/simPigeonIMU-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "eeed1d075a64c2ae9ec2fa5febd74386d40952f9f393ddb6c3db6907e9f7ed54",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simPigeonIMU/27.0.0-beta-1/simPigeonIMU-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "6f8cf648aca8343f532893db99433ced871a31d3581eebf1c061d5e1718fc6ca",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simPigeonIMU:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simpigeonimu_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simPigeonIMU/27.0.0-beta-1/simPigeonIMU-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "0d3a35055c7398c46884bd3ef428124a6c945ad76e593f49287bd04ac1340bc1",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simPigeonIMU:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simpigeonimu_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simPigeonIMU/26.70.0-alpha-2/simPigeonIMU-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "660742ef45c55fbd837d4b9b8729f183000fcda1f98687c41ccb1b8ab1aa4b07",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simPigeonIMU/27.0.0-beta-1/simPigeonIMU-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "14d52aa3af5c9e3f8674ca0c9672d2097c8d17aaa9dcfb5d6ae889219d978bb3",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simPigeonIMU:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simpigeonimu_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simPigeonIMU/26.70.0-alpha-2/simPigeonIMU-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "5dc4ce5489d68fc4a994b4579f1fde0de80b856e0bc50a2c21ec378c45a28c22",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simPigeonIMU/27.0.0-beta-1/simPigeonIMU-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "d2427cbd16076d839f1d96c5f0c45ca722e5d815ceeeaf459df7a0c144503e1a",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simPigeonIMU:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simpigeonimu_osxuniversal",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simPigeonIMU/26.70.0-alpha-2/simPigeonIMU-26.70.0-alpha-2-osxuniversal.zip",
-        sha256 = "92404d16bc48da976a0d86e960ab45b1bd7c4b60b119ac04b0ab91ced4d3dd93",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simPigeonIMU/27.0.0-beta-1/simPigeonIMU-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "a9f5c1eef65062fa6916319d07ad1de1a8b917ae17b63556771b2db6771c296d",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simPigeonIMU:shared.BUILD.bazel",
         patch_cmds = [
             "install_name_tool -id @rpath/libCTRE_SimPigeonIMU.dylib osx/universal/shared/libCTRE_SimPigeonIMU.dylib",
@@ -64,36 +71,43 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocancoder_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANcoder/26.70.0-alpha-2/simProCANcoder-26.70.0-alpha-2-headers.zip",
-        sha256 = "5e1a41004316e8baa098ce040e746a51c1aa67df20aa3a46ac6c1131acad7bc6",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANcoder/27.0.0-beta-1/simProCANcoder-27.0.0-beta-1-headers.zip",
+        sha256 = "a8ba0083d9444f1c16501f5eff1449a0510224119f88c7c6a9ef26b40583854a",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocancoder_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANcoder/26.70.0-alpha-2/simProCANcoder-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "68f0863c765d081c23e037b9e0a0625326f2eebdbbd3a47199fab359ea61111e",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANcoder/27.0.0-beta-1/simProCANcoder-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "2e5b700bba75985e30cfa0126f8ce97916d665a7991673b23ad35d6ca1a73a41",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANcoder:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simprocancoder_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANcoder/27.0.0-beta-1/simProCANcoder-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "605ed5b76956df87adeaccd103d464d88cdbabc25c7287bae891d2381375ca23",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANcoder:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocancoder_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANcoder/26.70.0-alpha-2/simProCANcoder-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "33e9542fbb05e29793bb98ab1262e46a7318d730cfe5b67c24d9f4bf841e9d83",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANcoder/27.0.0-beta-1/simProCANcoder-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "7ec0358f3e4d835c144797ee654ecb4a8a5a2776efe508934393f57d127dd1d4",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANcoder:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocancoder_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANcoder/26.70.0-alpha-2/simProCANcoder-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "3c4c09e32cb59cdec27295483b2b8d330359996f08bab06b4e3a9c199b64a077",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANcoder/27.0.0-beta-1/simProCANcoder-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "6d74efc61c5f60cf50fd42a93398d12af50270db43c2ab13ed02d2199d1b0e29",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANcoder:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocancoder_osxuniversal",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANcoder/26.70.0-alpha-2/simProCANcoder-26.70.0-alpha-2-osxuniversal.zip",
-        sha256 = "e48757b8e24ffce14254bbaba0701450c71f83bcd163c954e580a4d19cdf17a4",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANcoder/27.0.0-beta-1/simProCANcoder-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "c5958d4c147107d949d9498367e9b5ebf875c06f5bf3689b63ccc60922f2760e",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANcoder:shared.BUILD.bazel",
         patch_cmds = [
             "install_name_tool -id @rpath/libCTRE_SimProCANcoder.dylib osx/universal/shared/libCTRE_SimProCANcoder.dylib",
@@ -102,36 +116,43 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocandi_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdi/26.70.0-alpha-2/simProCANdi-26.70.0-alpha-2-headers.zip",
-        sha256 = "5e1a41004316e8baa098ce040e746a51c1aa67df20aa3a46ac6c1131acad7bc6",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdi/27.0.0-beta-1/simProCANdi-27.0.0-beta-1-headers.zip",
+        sha256 = "a8ba0083d9444f1c16501f5eff1449a0510224119f88c7c6a9ef26b40583854a",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocandi_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdi/26.70.0-alpha-2/simProCANdi-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "409e9b3ad1e03bbe5c070626d0ccd10c5ad1507f3bd2988aef789997b9f7093f",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdi/27.0.0-beta-1/simProCANdi-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "df43a14cb023641d34d185d22fca084b3a7b100cb838d37ce51e4f95038fec11",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANdi:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simprocandi_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdi/27.0.0-beta-1/simProCANdi-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "1095a417f531f6631b4129d61736c5f9f8572d68e1bbbfb03eb9efb6f40bae52",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANdi:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocandi_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdi/26.70.0-alpha-2/simProCANdi-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "c02fe69b797ae068fee9066314a13ed07a360f6cb3602b6cf79e3e4d0a5d9765",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdi/27.0.0-beta-1/simProCANdi-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "490b3f5878f10d842df234f8dc9f9977f1d65cd99b46c4ccd01adaab4f1bf359",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANdi:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocandi_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdi/26.70.0-alpha-2/simProCANdi-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "5094b363e882141485bd835cf9ffb53aeaa2fd2cb0f9e0a8df381d521e96d2f5",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdi/27.0.0-beta-1/simProCANdi-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "85703c4752c1483d4245053227426bd301599b29ad9639e2c7d5f27b0e38c509",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANdi:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocandi_osxuniversal",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdi/26.70.0-alpha-2/simProCANdi-26.70.0-alpha-2-osxuniversal.zip",
-        sha256 = "8bd22d89027e59e79174d554d7416379ae00d1c15f91ab22b47fbacfdf340393",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdi/27.0.0-beta-1/simProCANdi-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "7a1166be5198136997b47b021ca7e12931556b8e5985f5e82029177cc6c888c6",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANdi:shared.BUILD.bazel",
         patch_cmds = [
             "install_name_tool -id @rpath/libCTRE_SimProCANdi.dylib osx/universal/shared/libCTRE_SimProCANdi.dylib",
@@ -140,36 +161,43 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocandle_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdle/26.70.0-alpha-2/simProCANdle-26.70.0-alpha-2-headers.zip",
-        sha256 = "5e1a41004316e8baa098ce040e746a51c1aa67df20aa3a46ac6c1131acad7bc6",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdle/27.0.0-beta-1/simProCANdle-27.0.0-beta-1-headers.zip",
+        sha256 = "a8ba0083d9444f1c16501f5eff1449a0510224119f88c7c6a9ef26b40583854a",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocandle_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdle/26.70.0-alpha-2/simProCANdle-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "dbbdf9637603b3812d85350532332a5eb0e409d84faa910dfa6b70da1a5f49aa",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdle/27.0.0-beta-1/simProCANdle-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "b889a3d208c140e3872cef8e746f02ff36f47f295cadea005abf7c4d9262f965",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANdle:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simprocandle_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdle/27.0.0-beta-1/simProCANdle-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "db316edd88f8e91f8fe4a17fb2049109a0fe62dc219b8888cdae8969a0568365",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANdle:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocandle_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdle/26.70.0-alpha-2/simProCANdle-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "ebc64f0519526b950253e386506eb692afcef7fe4608f3c0c5832c14c957a86f",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdle/27.0.0-beta-1/simProCANdle-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "0d5289a8d9f17fc89168cfcfbd7738074a54f0aa1bf82bdf610d9304dabdb9eb",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANdle:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocandle_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdle/26.70.0-alpha-2/simProCANdle-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "a16017d0d926ac67c50408d58febd281f2062160bdb4d774a1849d739fb2b8e2",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdle/27.0.0-beta-1/simProCANdle-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "930e3b6c46be385dc368c2a9a76c2a6273ba5e5d8f336d1d083e20361c8824a7",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANdle:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocandle_osxuniversal",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdle/26.70.0-alpha-2/simProCANdle-26.70.0-alpha-2-osxuniversal.zip",
-        sha256 = "144371bea107802c5d2d9ec26d889cb2cc1b2435324bdda6a1f95e54366aebf3",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANdle/27.0.0-beta-1/simProCANdle-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "0a54739d09c7d4e7b172cb95cf3d7fe1b57c350b22ba7398144d81c9c0783575",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANdle:shared.BUILD.bazel",
         patch_cmds = [
             "install_name_tool -id @rpath/libCTRE_SimProCANdle.dylib osx/universal/shared/libCTRE_SimProCANdle.dylib",
@@ -178,36 +206,43 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocanrange_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANrange/26.70.0-alpha-2/simProCANrange-26.70.0-alpha-2-headers.zip",
-        sha256 = "5e1a41004316e8baa098ce040e746a51c1aa67df20aa3a46ac6c1131acad7bc6",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANrange/27.0.0-beta-1/simProCANrange-27.0.0-beta-1-headers.zip",
+        sha256 = "a8ba0083d9444f1c16501f5eff1449a0510224119f88c7c6a9ef26b40583854a",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocanrange_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANrange/26.70.0-alpha-2/simProCANrange-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "9d7a5ea6a3abb22b1ce52085e22884bfeeef63a29d00756cf6e0c74a807fd1cf",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANrange/27.0.0-beta-1/simProCANrange-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "75b44101a9daa1705ecb2276d7e71b88f4e3ec1105370193e30e03afaa4f1943",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANrange:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simprocanrange_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANrange/27.0.0-beta-1/simProCANrange-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "4179dd4b6d175c4f44668e035c5976660c64246650d9b55175e43ea545bfa2bf",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANrange:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocanrange_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANrange/26.70.0-alpha-2/simProCANrange-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "83561486ac9ff2f038f4b9923b16af09e9553a85adddad869e9bd3b3335810a0",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANrange/27.0.0-beta-1/simProCANrange-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "7b2c4ab31569574edab673bab891df2ff93dcd779ded73f64503cbae567e5ca6",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANrange:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocanrange_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANrange/26.70.0-alpha-2/simProCANrange-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "cf86d1dbcf9f5c46f87f290e0705afd59f3ce13b6efddd5215a482b978b9aa31",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANrange/27.0.0-beta-1/simProCANrange-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "076ce0ec8bc9069b7ebaa3041badcfd37055fbe63cd29769a1fe6042d6d3c03c",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANrange:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprocanrange_osxuniversal",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANrange/26.70.0-alpha-2/simProCANrange-26.70.0-alpha-2-osxuniversal.zip",
-        sha256 = "c4b21c29101775ec2d66826adebbfa76a42411798b2cc92e52669022d8cdc61c",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProCANrange/27.0.0-beta-1/simProCANrange-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "7abbe1a9ff13efcc5f800f24ab96254efb5c312da955d25ff00828ea3b3475a2",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProCANrange:shared.BUILD.bazel",
         patch_cmds = [
             "install_name_tool -id @rpath/libCTRE_SimProCANrange.dylib osx/universal/shared/libCTRE_SimProCANrange.dylib",
@@ -216,36 +251,43 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simpropigeon2_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon2/26.70.0-alpha-2/simProPigeon2-26.70.0-alpha-2-headers.zip",
-        sha256 = "5e1a41004316e8baa098ce040e746a51c1aa67df20aa3a46ac6c1131acad7bc6",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon2/27.0.0-beta-1/simProPigeon2-27.0.0-beta-1-headers.zip",
+        sha256 = "a8ba0083d9444f1c16501f5eff1449a0510224119f88c7c6a9ef26b40583854a",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simpropigeon2_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon2/26.70.0-alpha-2/simProPigeon2-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "9b84059383bb7b0b94d49c487f391b3788a26a62353fde6c266de275d8e2a868",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon2/27.0.0-beta-1/simProPigeon2-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "36da295753282e4c4d31e1eb4d79566be26cc8035cd24236ddc7e8c97b3c413f",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simProPigeon2:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simpropigeon2_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon2/27.0.0-beta-1/simProPigeon2-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "ad28c468763d316e4a0f015c585e7c57ced890b553443b178acd6c097da74eba",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProPigeon2:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simpropigeon2_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon2/26.70.0-alpha-2/simProPigeon2-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "faa009a2054c9aab5545c2e186d0e7fbee0bc226af5d8d12db730ffa07b52d87",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon2/27.0.0-beta-1/simProPigeon2-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "67bea4e71f774380fdc7cb009596dd79043d397d883dd3e7915bef06dedffbe5",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProPigeon2:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simpropigeon2_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon2/26.70.0-alpha-2/simProPigeon2-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "53100dbced0f6fa7b066bf8329ed1166fe1697bc97a2b4c19d57d23e0a8dd343",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon2/27.0.0-beta-1/simProPigeon2-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "58c09e5008fe77c4fa472c29a4254eb95bfff8969793c03bb5989bfbce6f032f",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProPigeon2:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simpropigeon2_osxuniversal",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon2/26.70.0-alpha-2/simProPigeon2-26.70.0-alpha-2-osxuniversal.zip",
-        sha256 = "975169e71410e626e5ac22d29f2c8b69b7d5920df74bcb0ea03970b33b186047",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon2/27.0.0-beta-1/simProPigeon2-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "2ffed195ea5cce9752f85f8b65cfb2b52221c018a0b21d11836f9268af8f54fe",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProPigeon2:shared.BUILD.bazel",
         patch_cmds = [
             "install_name_tool -id @rpath/libCTRE_SimProPigeon2.dylib osx/universal/shared/libCTRE_SimProPigeon2.dylib",
@@ -253,37 +295,86 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
     )
     maybe(
         http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simpropigeon3_headers",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon3/27.0.0-beta-1/simProPigeon3-27.0.0-beta-1-headers.zip",
+        sha256 = "a8ba0083d9444f1c16501f5eff1449a0510224119f88c7c6a9ef26b40583854a",
+        build_file_content = cc_library_headers,
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simpropigeon3_windowsx86-64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon3/27.0.0-beta-1/simProPigeon3-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "4ec6fa98cc89e7231cf76955defee9849534e9df19e6afbc6679225f8d205ff6",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simProPigeon3:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simpropigeon3_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon3/27.0.0-beta-1/simProPigeon3-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "f9dce932a502d7d308c42433815205ff76abe07a8c847c68d4ced5c0f823f8e4",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simProPigeon3:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simpropigeon3_linuxx86-64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon3/27.0.0-beta-1/simProPigeon3-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "ce1323b9495a5717f15b252c0987f4b2d68a66cd6876939ca9595846dafbf3b2",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simProPigeon3:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simpropigeon3_linuxarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon3/27.0.0-beta-1/simProPigeon3-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "98502698ac0787a565bf4611782ec5906828c530df1319cba061d576a3727d32",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simProPigeon3:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simpropigeon3_osxuniversal",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProPigeon3/27.0.0-beta-1/simProPigeon3-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "af79040ac0e779135734e15c096117d1b9b41e6fc0645905e3dd3ad9c922879d",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simProPigeon3:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprotalonfx_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFX/26.70.0-alpha-2/simProTalonFX-26.70.0-alpha-2-headers.zip",
-        sha256 = "5e1a41004316e8baa098ce040e746a51c1aa67df20aa3a46ac6c1131acad7bc6",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFX/27.0.0-beta-1/simProTalonFX-27.0.0-beta-1-headers.zip",
+        sha256 = "a8ba0083d9444f1c16501f5eff1449a0510224119f88c7c6a9ef26b40583854a",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprotalonfx_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFX/26.70.0-alpha-2/simProTalonFX-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "d21a6fb39952674dfd17f1f723edbb8578d9fe9f15246f70fc09f146ffb1904e",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFX/27.0.0-beta-1/simProTalonFX-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "42873104a2854768bb89770e770e8b17e5f0bc30b8a9931e2beadaa3cd6c20fc",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simProTalonFX:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simprotalonfx_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFX/27.0.0-beta-1/simProTalonFX-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "8fb6317c782307ce4bf5b30128236d51a15efb5b5f8c8683c1298b5884d6aaf5",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProTalonFX:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprotalonfx_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFX/26.70.0-alpha-2/simProTalonFX-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "a8afe92d56b1dd01c17fef7cdde34c38d3e20dc056d204f05dc205e9bcda1c08",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFX/27.0.0-beta-1/simProTalonFX-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "5a7dee7e98e1ce94382d5d44592b012ef957152929adc610ed049cdf74f9e7ea",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProTalonFX:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprotalonfx_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFX/26.70.0-alpha-2/simProTalonFX-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "edbdaacb2d7c2332290ea3961c9e1829b99b12558c866db7058f7ca6578b197a",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFX/27.0.0-beta-1/simProTalonFX-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "859b7f8aeacde835a841e753a10de65e5d3403bf9d5e22ffc730e8ada3d01f49",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProTalonFX:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprotalonfx_osxuniversal",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFX/26.70.0-alpha-2/simProTalonFX-26.70.0-alpha-2-osxuniversal.zip",
-        sha256 = "664408695c0cfc131b543e65db852c2878dc2f59df320077f20949e648621897",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFX/27.0.0-beta-1/simProTalonFX-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "d1d7d1e948580e81f31b38a0218ee38caf5d61be158de1c2d22613b8198dba36",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProTalonFX:shared.BUILD.bazel",
         patch_cmds = [
             "install_name_tool -id @rpath/libCTRE_SimProTalonFX.dylib osx/universal/shared/libCTRE_SimProTalonFX.dylib",
@@ -292,36 +383,43 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprotalonfxs_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFXS/26.70.0-alpha-2/simProTalonFXS-26.70.0-alpha-2-headers.zip",
-        sha256 = "5e1a41004316e8baa098ce040e746a51c1aa67df20aa3a46ac6c1131acad7bc6",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFXS/27.0.0-beta-1/simProTalonFXS-27.0.0-beta-1-headers.zip",
+        sha256 = "a8ba0083d9444f1c16501f5eff1449a0510224119f88c7c6a9ef26b40583854a",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprotalonfxs_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFXS/26.70.0-alpha-2/simProTalonFXS-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "6354d258d7f95bb7f1869bd9e9f7b2823dfbcbe79e583e54a754bf218f1308ea",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFXS/27.0.0-beta-1/simProTalonFXS-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "62ffcb268935437e2237660b69b6e6cab1b8809a84a1e1e3859a337a741e762e",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simProTalonFXS:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simprotalonfxs_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFXS/27.0.0-beta-1/simProTalonFXS-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "f9b2c93144499bb4eeedb2cc94004b14741aeba675fcae005182d838b6718691",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProTalonFXS:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprotalonfxs_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFXS/26.70.0-alpha-2/simProTalonFXS-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "9733c27d50529deeaaf3fedd88c64f8d706b0664b3177a629c78f64f5fce7f6c",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFXS/27.0.0-beta-1/simProTalonFXS-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "254c2abd58f7626cb55b7db6ace0fd653cab44426e71e71c886a344624d77a93",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProTalonFXS:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprotalonfxs_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFXS/26.70.0-alpha-2/simProTalonFXS-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "ad5bfb089b2282ef45cc81e9c2485607e6576ececa57e2892830050eecfa6b7c",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFXS/27.0.0-beta-1/simProTalonFXS-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "6ed01ae0b0402b96c6b9dc70e64c66fc4622a7a0869433c6f1eb85e3342b1bd6",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProTalonFXS:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simprotalonfxs_osxuniversal",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFXS/26.70.0-alpha-2/simProTalonFXS-26.70.0-alpha-2-osxuniversal.zip",
-        sha256 = "76d26e40e946e6cb20973415c4ff7782029179083294089421da869897f92a29",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simProTalonFXS/27.0.0-beta-1/simProTalonFXS-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "ec0a4e3e7d9183c6c4ebdf8ef6e7b1d944ab862eb567626719ca13ee48867ed9",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simProTalonFXS:shared.BUILD.bazel",
         patch_cmds = [
             "install_name_tool -id @rpath/libCTRE_SimProTalonFXS.dylib osx/universal/shared/libCTRE_SimProTalonFXS.dylib",
@@ -330,36 +428,43 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simtalonsrx_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simTalonSRX/26.70.0-alpha-2/simTalonSRX-26.70.0-alpha-2-headers.zip",
-        sha256 = "5e1a41004316e8baa098ce040e746a51c1aa67df20aa3a46ac6c1131acad7bc6",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simTalonSRX/27.0.0-beta-1/simTalonSRX-27.0.0-beta-1-headers.zip",
+        sha256 = "a8ba0083d9444f1c16501f5eff1449a0510224119f88c7c6a9ef26b40583854a",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simtalonsrx_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simTalonSRX/26.70.0-alpha-2/simTalonSRX-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "92798891f308a3656221783cb93f2263607e074ce6955a43524574123742afa8",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simTalonSRX/27.0.0-beta-1/simTalonSRX-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "47760a55a620a7c8062c009b7886622f1d0918e463b8850c8c48bf44ba98c581",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simTalonSRX:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simtalonsrx_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simTalonSRX/27.0.0-beta-1/simTalonSRX-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "a7ebe5c42a510e8656ec8796f63844d8cc4a854d71325271f3580064f3863053",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simTalonSRX:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simtalonsrx_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simTalonSRX/26.70.0-alpha-2/simTalonSRX-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "bd989c3d75ef62cc7fc290951763b79a59b5366883e9cb54b83a37015d67774d",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simTalonSRX/27.0.0-beta-1/simTalonSRX-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "0389221e384f517c83c735c39107f81858073522cd676b0af6ce5204d151065c",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simTalonSRX:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simtalonsrx_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simTalonSRX/26.70.0-alpha-2/simTalonSRX-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "189e1965439918ff2cf790b2f2ab5cf94aad7ff1695fc5d05693f20b6fb72c17",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simTalonSRX/27.0.0-beta-1/simTalonSRX-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "48ecdd9330bab0579b498e56f9cfae7b33ce5454db46f047d5be657c2454b191",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simTalonSRX:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simtalonsrx_osxuniversal",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simTalonSRX/26.70.0-alpha-2/simTalonSRX-26.70.0-alpha-2-osxuniversal.zip",
-        sha256 = "d0ebb8c10810b030fc1ee276b562d27851f61c775216774da9a4bd2e11bd2006",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simTalonSRX/27.0.0-beta-1/simTalonSRX-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "320b85c49ec14ebfa99428969cb4fca3da86860d12c7dae7ca649010915977af",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simTalonSRX:shared.BUILD.bazel",
         patch_cmds = [
             "install_name_tool -id @rpath/libCTRE_SimTalonSRX.dylib osx/universal/shared/libCTRE_SimTalonSRX.dylib",
@@ -368,36 +473,43 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simvictorspx_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simVictorSPX/26.70.0-alpha-2/simVictorSPX-26.70.0-alpha-2-headers.zip",
-        sha256 = "5e1a41004316e8baa098ce040e746a51c1aa67df20aa3a46ac6c1131acad7bc6",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simVictorSPX/27.0.0-beta-1/simVictorSPX-27.0.0-beta-1-headers.zip",
+        sha256 = "a8ba0083d9444f1c16501f5eff1449a0510224119f88c7c6a9ef26b40583854a",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simvictorspx_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simVictorSPX/26.70.0-alpha-2/simVictorSPX-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "4bd24974e761cb8171229d1eb53c3d4c0d7c16f7f21caddd4a750629b9ef632f",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simVictorSPX/27.0.0-beta-1/simVictorSPX-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "94d36ac39e596d6e67203abe677d073f5aae1b08bc678c1680c96c04ed8aad54",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/simVictorSPX:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_simvictorspx_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simVictorSPX/27.0.0-beta-1/simVictorSPX-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "d0c9915fbc31fa46fa5cc53cc02c1cfb3954c757e226a55956720be0aa58af63",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simVictorSPX:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simvictorspx_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simVictorSPX/26.70.0-alpha-2/simVictorSPX-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "707ef828cf385743682b8ea17e9abd70873ec0a1dc122a5ec82de6f876051a98",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simVictorSPX/27.0.0-beta-1/simVictorSPX-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "51689b0a63a192d3da75d62df7dea16a11e9b36e400add1e631ce1ff188ec51c",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simVictorSPX:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simvictorspx_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simVictorSPX/26.70.0-alpha-2/simVictorSPX-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "ee9cd4d4f65624c2154d47fd1109149678ea742af0a931195365d3d08a0c207a",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simVictorSPX/27.0.0-beta-1/simVictorSPX-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "551fab895dea13cfdff13c0d84353e461ed289937366609f482ccf55acd91bb2",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simVictorSPX:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_simvictorspx_osxuniversal",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simVictorSPX/26.70.0-alpha-2/simVictorSPX-26.70.0-alpha-2-osxuniversal.zip",
-        sha256 = "25c6cac6f64f8c042c62891c1b52a3d063627008f5fbbf439128c3fae360b287",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/simVictorSPX/27.0.0-beta-1/simVictorSPX-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "810b138c687018c39986381f74f1d12bf24b1581d17b2411b4852429c45c2522",
         build_file = "@bzlmodrio-phoenix6//private/cpp/simVictorSPX:shared.BUILD.bazel",
         patch_cmds = [
             "install_name_tool -id @rpath/libCTRE_SimVictorSPX.dylib osx/universal/shared/libCTRE_SimVictorSPX.dylib",
@@ -406,71 +518,85 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_tools_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/tools/26.70.0-alpha-2/tools-26.70.0-alpha-2-headers.zip",
-        sha256 = "e746398fca3a71270c45ff0b3d147da2f187ff957fe8ff096c97d3dd0fe857c0",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/tools/27.0.0-beta-1/tools-27.0.0-beta-1-headers.zip",
+        sha256 = "c597c0dac034b41b80f94461cfdf85627bf002fa6616ec82f7c016117d13a2a1",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_tools_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/tools/26.70.0-alpha-2/tools-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "bf9c916c11da54c9de0c8fa385735c5f8fc4185a5199aa9f8b0dfc4ebef2dc66",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/tools/27.0.0-beta-1/tools-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "e717611d65b29c4ae787e88f218ec3e71a15e8dd1b03fd96c4346b8a9c887a6f",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/tools:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_tools_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/tools/27.0.0-beta-1/tools-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "e7da3d49c00d9e59a3ce2493ee9f7b47d5e040ce0fac323eb837e067b1c95a77",
         build_file = "@bzlmodrio-phoenix6//private/cpp/tools:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_tools_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/tools/26.70.0-alpha-2/tools-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "24924e6346f3bc6b9a0dd124047d65d40bdd54f85afb31f1a26351dae76b0438",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/tools/27.0.0-beta-1/tools-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "8f1d097b25d6363a7ee6715b09a0d9a09ba3178085b59262f36ad47578f50de0",
         build_file = "@bzlmodrio-phoenix6//private/cpp/tools:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_tools_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/tools/26.70.0-alpha-2/tools-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "7bb1edb40c0b5752cf7b62b5a1abbc00f6d7f84d504145d04c6b912c49ad1fca",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/tools/27.0.0-beta-1/tools-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "005d99ecdba260a21a1ff51697bb3c3e67da2b63ff89fc98bb4ab9ec3df8a314",
         build_file = "@bzlmodrio-phoenix6//private/cpp/tools:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_tools_linuxsystemcore",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/tools/26.70.0-alpha-2/tools-26.70.0-alpha-2-linuxsystemcore.zip",
-        sha256 = "94f47e069e88b6c478024c4fda179ea9b90ef490813bfcc3874be7bb9e96bd61",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/tools/27.0.0-beta-1/tools-27.0.0-beta-1-linuxsystemcore.zip",
+        sha256 = "b8c192a10c003d924094860581ae2af962abbd42a6ba737f760253106b878233",
         build_file = "@bzlmodrio-phoenix6//private/cpp/tools:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_tools-sim_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/tools-sim/26.70.0-alpha-2/tools-sim-26.70.0-alpha-2-headers.zip",
-        sha256 = "e746398fca3a71270c45ff0b3d147da2f187ff957fe8ff096c97d3dd0fe857c0",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/tools-sim/27.0.0-beta-1/tools-sim-27.0.0-beta-1-headers.zip",
+        sha256 = "c597c0dac034b41b80f94461cfdf85627bf002fa6616ec82f7c016117d13a2a1",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_tools-sim_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/tools-sim/26.70.0-alpha-2/tools-sim-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "c511f7c08d2ae65c5783e93d4f2d6915a1d36356d0db975197cdd379f8b03f2a",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/tools-sim/27.0.0-beta-1/tools-sim-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "fdcd72692b82d63c81dd1da87391be310a1570f6f52b0c83559f25fa25e2a32d",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/tools-sim:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_tools-sim_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/tools-sim/27.0.0-beta-1/tools-sim-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "450cc8ad688ab4b5d2946c771dc57c878d1c139bd596633c1e3c1e5d64c293f9",
         build_file = "@bzlmodrio-phoenix6//private/cpp/tools-sim:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_tools-sim_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/tools-sim/26.70.0-alpha-2/tools-sim-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "ffb495c8e238bf2293d1496c73db0cb139790d263ba190a1f57a4a4dd9ba60f2",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/tools-sim/27.0.0-beta-1/tools-sim-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "bf144d17b558c34ce5460607d3a859b4087c97b96399d6f881e3cabd0386cb08",
         build_file = "@bzlmodrio-phoenix6//private/cpp/tools-sim:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_tools-sim_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/tools-sim/26.70.0-alpha-2/tools-sim-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "edf7cf01d448f0677027369311096725607a1b2b9fadff7f2c284c96bfac80e8",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/tools-sim/27.0.0-beta-1/tools-sim-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "bfeb90efd4be8d46d1c7031fe679927fc9a835219fda0d6493c9e1bfc9c415a3",
         build_file = "@bzlmodrio-phoenix6//private/cpp/tools-sim:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_tools-sim_osxuniversal",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/tools-sim/26.70.0-alpha-2/tools-sim-26.70.0-alpha-2-osxuniversal.zip",
-        sha256 = "ef3673591901bd8778906e542489573ba0ddeecba0b03055a5f614373faf89b1",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/tools-sim/27.0.0-beta-1/tools-sim-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "560a99ccbd7c82d2fed9e5cf4fd15fba30765997f3eb362e47661bff0047be4b",
         build_file = "@bzlmodrio-phoenix6//private/cpp/tools-sim:shared.BUILD.bazel",
         patch_cmds = [
             "install_name_tool -id @rpath/libCTRE_PhoenixTools_Sim.dylib osx/universal/shared/libCTRE_PhoenixTools_Sim.dylib",
@@ -487,71 +613,85 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_wpiapi-cpp_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/wpiapi-cpp/26.70.0-alpha-2/wpiapi-cpp-26.70.0-alpha-2-headers.zip",
-        sha256 = "94207cb16417a81470877b761ccbc27aeae008b9299884c17a48f32c047b3d4a",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/wpiapi-cpp/27.0.0-beta-1/wpiapi-cpp-27.0.0-beta-1-headers.zip",
+        sha256 = "301eccbaf54b858677521e10b667db3b9bae54d43b81704fc90e431dd051b540",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_wpiapi-cpp_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/wpiapi-cpp/26.70.0-alpha-2/wpiapi-cpp-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "0e58d2ccf3b774d4707e05ab0462ea44912b0ae647d0a6733a173976e0a1e641",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/wpiapi-cpp/27.0.0-beta-1/wpiapi-cpp-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "d4a68b53ea0b93d9a90984098708474e2de9d42eec2a46675c529d496c9da043",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/wpiapi-cpp:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_wpiapi-cpp_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/wpiapi-cpp/27.0.0-beta-1/wpiapi-cpp-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "3ac5a35e6b5921af2645aacf0ef877193491108a521e0b707e8e63036fd180d6",
         build_file = "@bzlmodrio-phoenix6//private/cpp/wpiapi-cpp:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_wpiapi-cpp_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/wpiapi-cpp/26.70.0-alpha-2/wpiapi-cpp-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "b2f069e488cbac5e853d433fecf2dc3956b0cbe372db43878e146b2e9aab91b1",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/wpiapi-cpp/27.0.0-beta-1/wpiapi-cpp-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "50eefb3f8b73537684f7d4933c65bd8415f1d66d8a1ad3044a6aba041c25018b",
         build_file = "@bzlmodrio-phoenix6//private/cpp/wpiapi-cpp:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_wpiapi-cpp_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/wpiapi-cpp/26.70.0-alpha-2/wpiapi-cpp-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "516f007ad7eaa6edfda699ab543ad04416b1d8808a17849de16b1408ae9f5c9f",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/wpiapi-cpp/27.0.0-beta-1/wpiapi-cpp-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "118b074955cd98a003dad34f09f10a93c62aadf4fe928bc934449a10e006786a",
         build_file = "@bzlmodrio-phoenix6//private/cpp/wpiapi-cpp:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_wpiapi-cpp_linuxsystemcore",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/wpiapi-cpp/26.70.0-alpha-2/wpiapi-cpp-26.70.0-alpha-2-linuxsystemcore.zip",
-        sha256 = "8b7f59e7661b0dca815ed5fd0daa9d21d8c648809e1c0b4164cdfda355d2595d",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/wpiapi-cpp/27.0.0-beta-1/wpiapi-cpp-27.0.0-beta-1-linuxsystemcore.zip",
+        sha256 = "deb7e9ad1aaffd0cc42c19d0a9f72e338786c5c38c0ed21185d0a7a22f7a5295",
         build_file = "@bzlmodrio-phoenix6//private/cpp/wpiapi-cpp:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_wpiapi-cpp-sim_headers",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/wpiapi-cpp-sim/26.70.0-alpha-2/wpiapi-cpp-sim-26.70.0-alpha-2-headers.zip",
-        sha256 = "94207cb16417a81470877b761ccbc27aeae008b9299884c17a48f32c047b3d4a",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/wpiapi-cpp-sim/27.0.0-beta-1/wpiapi-cpp-sim-27.0.0-beta-1-headers.zip",
+        sha256 = "301eccbaf54b858677521e10b667db3b9bae54d43b81704fc90e431dd051b540",
         build_file_content = cc_library_headers,
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_wpiapi-cpp-sim_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/wpiapi-cpp-sim/26.70.0-alpha-2/wpiapi-cpp-sim-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "d8d3a90c85b3ea57f934f9547648a1475f9be3e7a6a0f060f82c72f436e42b63",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/wpiapi-cpp-sim/27.0.0-beta-1/wpiapi-cpp-sim-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "13bc500d4356b7b8b58779758991299c8d3db4077ad0f389517eda52fc71e85a",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/wpiapi-cpp-sim:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_wpiapi-cpp-sim_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/wpiapi-cpp-sim/27.0.0-beta-1/wpiapi-cpp-sim-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "80a289715dee7452c996b3e5c188cb42bad2f5e4008c01cea7f2dc8eae478c79",
         build_file = "@bzlmodrio-phoenix6//private/cpp/wpiapi-cpp-sim:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_wpiapi-cpp-sim_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/wpiapi-cpp-sim/26.70.0-alpha-2/wpiapi-cpp-sim-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "6cf62030b78c1cf1a56f74fb44e99f1e6ae35daa1b8fd791068429b1faa11f99",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/wpiapi-cpp-sim/27.0.0-beta-1/wpiapi-cpp-sim-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "82bb0fbd7f02ad4a94ad340f5020a7eb282fc67e3d3f1825d5ec78fd0200fe5d",
         build_file = "@bzlmodrio-phoenix6//private/cpp/wpiapi-cpp-sim:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_wpiapi-cpp-sim_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/wpiapi-cpp-sim/26.70.0-alpha-2/wpiapi-cpp-sim-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "c138b3758fb44baf2f8f2fca9355ac7dd38a29e050f69489988be9ed1b398187",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/wpiapi-cpp-sim/27.0.0-beta-1/wpiapi-cpp-sim-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "40daed9bbbb35886f23b1b8979b5bdaf145195e8ec7bb48ce67649d97ec437f6",
         build_file = "@bzlmodrio-phoenix6//private/cpp/wpiapi-cpp-sim:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_wpiapi-cpp-sim_osxuniversal",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/wpiapi-cpp-sim/26.70.0-alpha-2/wpiapi-cpp-sim-26.70.0-alpha-2-osxuniversal.zip",
-        sha256 = "9781ef25a31fc5ad8d02a237fdb04e08972f512b09b12b3437667d2a15a85177",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/wpiapi-cpp-sim/27.0.0-beta-1/wpiapi-cpp-sim-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "fb8e5e373b0f1c340f757f33740e0b477fe07672ef60dd1307255bb11328e979",
         build_file = "@bzlmodrio-phoenix6//private/cpp/wpiapi-cpp-sim:shared.BUILD.bazel",
         patch_cmds = [
             "install_name_tool -id @rpath/libCTRE_Phoenix6_WPISim.dylib osx/universal/shared/libCTRE_Phoenix6_WPISim.dylib",
@@ -580,57 +720,71 @@ def __setup_bzlmodrio_phoenix6_cpp_dependencies(mctx):
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_api-cpp_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/api-cpp/26.70.0-alpha-2/api-cpp-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "782e1b0c0b11cf30a834fb4c71aa5f0b48d5457cd6d6af5d4668f484cf3035e7",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/api-cpp/27.0.0-beta-1/api-cpp-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "dc4e0c3aef711447fe2212f0056e39386360437002dfd12a2ca66a9565a052b2",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/api-cpp:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_api-cpp_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/api-cpp/27.0.0-beta-1/api-cpp-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "a32bc189363f3614aa87d065806de3bb35f06f678fc15f27001588724d4045ef",
         build_file = "@bzlmodrio-phoenix6//private/cpp/api-cpp:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_api-cpp_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/api-cpp/26.70.0-alpha-2/api-cpp-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "979f2e4ea54eef038c4123cd58b005dff4617a0bed47ed1ebabb27f7189368fd",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/api-cpp/27.0.0-beta-1/api-cpp-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "a6c67879c8110a2d22d1fc679373574ed9fa6304031581dde44c620319a92403",
         build_file = "@bzlmodrio-phoenix6//private/cpp/api-cpp:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_api-cpp_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/api-cpp/26.70.0-alpha-2/api-cpp-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "101376b66005562c97ea76a45d2f6f671c98a165f67d52aab01e1aaa88d80a57",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/api-cpp/27.0.0-beta-1/api-cpp-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "7943441428c55d8cef6f6e7ec6abf41d796532ac39b4477187cce3aebc0bfefa",
         build_file = "@bzlmodrio-phoenix6//private/cpp/api-cpp:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_api-cpp_linuxsystemcore",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/api-cpp/26.70.0-alpha-2/api-cpp-26.70.0-alpha-2-linuxsystemcore.zip",
-        sha256 = "729bca8ffc3b36e6a40cb026cfd127de957a572eb40b833f36faed67ab1dfdd5",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/api-cpp/27.0.0-beta-1/api-cpp-27.0.0-beta-1-linuxsystemcore.zip",
+        sha256 = "0004ea8a38b8925cbdd1628037155168681ef1c4e64faeb9d705c4168458b850",
         build_file = "@bzlmodrio-phoenix6//private/cpp/api-cpp:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_api-cpp-sim_windowsx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/api-cpp-sim/26.70.0-alpha-2/api-cpp-sim-26.70.0-alpha-2-windowsx86-64.zip",
-        sha256 = "cb44add13a02510ec2a3bac6cf50a7ac7316127a69349049505c4dc909c23b8b",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/api-cpp-sim/27.0.0-beta-1/api-cpp-sim-27.0.0-beta-1-windowsx86-64.zip",
+        sha256 = "43f178465517ce26975337668659e77a2fafc55944351c0ca162be1e89956a72",
+        build_file = "@bzlmodrio-phoenix6//private/cpp/api-cpp-sim:shared.BUILD.bazel",
+    )
+    maybe(
+        http_archive,
+        "bazelrio_com_ctre_phoenix6_sim_api-cpp-sim_windowsarm64",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/api-cpp-sim/27.0.0-beta-1/api-cpp-sim-27.0.0-beta-1-windowsarm64.zip",
+        sha256 = "0c04056271916ea6072474d534cdf510b517ee6b0dfeb81600223834f54a63be",
         build_file = "@bzlmodrio-phoenix6//private/cpp/api-cpp-sim:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_api-cpp-sim_linuxx86-64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/api-cpp-sim/26.70.0-alpha-2/api-cpp-sim-26.70.0-alpha-2-linuxx86-64.zip",
-        sha256 = "6df6b39fdb0bfd8e47db3dc084a02137a5ff85fe027076934d7c5c3ad03b3ae9",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/api-cpp-sim/27.0.0-beta-1/api-cpp-sim-27.0.0-beta-1-linuxx86-64.zip",
+        sha256 = "d7581c07e15b95e28b0ff80d7daf209c4d5067f4d3325f1ea4df5997ae13ea36",
         build_file = "@bzlmodrio-phoenix6//private/cpp/api-cpp-sim:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_api-cpp-sim_linuxarm64",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/api-cpp-sim/26.70.0-alpha-2/api-cpp-sim-26.70.0-alpha-2-linuxarm64.zip",
-        sha256 = "9b0578a59f473c91d530e6587b9ef44fe478e892c19ee86c1afb8d2a946ec233",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/api-cpp-sim/27.0.0-beta-1/api-cpp-sim-27.0.0-beta-1-linuxarm64.zip",
+        sha256 = "49b9d9c6242dcb8d3fe96c5098e167a69b43a8f1596801f0f5ecb5963a9446b3",
         build_file = "@bzlmodrio-phoenix6//private/cpp/api-cpp-sim:shared.BUILD.bazel",
     )
     maybe(
         http_archive,
         "bazelrio_com_ctre_phoenix6_sim_api-cpp-sim_osxuniversal",
-        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/api-cpp-sim/26.70.0-alpha-2/api-cpp-sim-26.70.0-alpha-2-osxuniversal.zip",
-        sha256 = "077e5f9979100e28371fac1c0a288e7be90c6dc291b9f37a722a5300cdb5d1f7",
+        url = "https://maven.ctr-electronics.com/release/com/ctre/phoenix6/sim/api-cpp-sim/27.0.0-beta-1/api-cpp-sim-27.0.0-beta-1-osxuniversal.zip",
+        sha256 = "97e720585739e4a645eaa39b2030f77e0bfef3f61135403b0b7a7a9d59d2cea4",
         build_file = "@bzlmodrio-phoenix6//private/cpp/api-cpp-sim:shared.BUILD.bazel",
     )
 

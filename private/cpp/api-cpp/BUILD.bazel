@@ -3,6 +3,7 @@ load("@rules_cc//cc:defs.bzl", "cc_library")
 cc_library(
     name = "shared_interface",
     srcs = select({
+        "@wpilib_toolchains//conditions:windows_arm64": ["@bazelrio_com_ctre_phoenix6_api-cpp_windowsarm64//:shared_interface"],
         "@wpilib_toolchains//conditions:windows_x86_64": ["@bazelrio_com_ctre_phoenix6_api-cpp_windowsx86-64//:shared_interface"],
     }),
     linkstatic = True,
@@ -18,6 +19,7 @@ filegroup(
     name = "shared_raw",
     srcs = select({
         "@wpilib_toolchains//conditions:linux_x86_64": ["@bazelrio_com_ctre_phoenix6_api-cpp_linuxx86-64//:shared"],
+        "@wpilib_toolchains//conditions:windows_arm64": ["@bazelrio_com_ctre_phoenix6_api-cpp_windowsarm64//:shared"],
         "@wpilib_toolchains//conditions:windows_x86_64": ["@bazelrio_com_ctre_phoenix6_api-cpp_windowsx86-64//:shared"],
         "@wpilib_toolchains//constraints/is_systemcore:systemcore": ["@bazelrio_com_ctre_phoenix6_api-cpp_linuxsystemcore//:shared"],
         "@wpilib_toolchains//constraints/is_trixie64:trixie64": ["@bazelrio_com_ctre_phoenix6_api-cpp_linuxarm64//:shared"],
